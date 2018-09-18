@@ -1,4 +1,4 @@
-Parent:
+# Parent:
 
 As a **parent** when I first open the website I can login as a parent.
 
@@ -12,7 +12,7 @@ As a **parent** I want to be able to contact teachers privately through email or
 
 As a **parent** I want a user-friendly design.
 
-Teacher:
+# Teacher:
 
 As a **teacher** when I first open the website I can login as a teacher.
 
