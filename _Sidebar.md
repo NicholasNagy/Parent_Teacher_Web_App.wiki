@@ -1,11 +1,11 @@
 ### Sprint 1
 
-[Meeting 1](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-1)
+* [Meeting 1](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-1)
 
-[Meeting 2](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-2)
+* [Meeting 2](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-2)
 
-[Meeting 3](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-3)
+* [Meeting 3](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-3)
 
-[Meeting 4](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-4)
+* [Meeting 4](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-4)
 
-[Meeting 5](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-5)
+* [Meeting 5](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-5)
