@@ -1,4 +1,6 @@
 ### Sprint 1
+---
+
 * [User Storie](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/User-Stories)
 
 * [Meeting 1](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-1)
