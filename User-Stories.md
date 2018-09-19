@@ -25,7 +25,10 @@ As a **teacher** I can contact a specific parent privately.
 As a **teacher** I want a user-friendly design.
 
 
+
+
 When a user reaches our website, to login he has 2 choices either as a **Teacher** or as a **Parent**.
+
 As a **teacher** he/she can post grades of their students in his/her class, he/she can post pictures or videos related to activities done in class, he/she can comment on posts, and he/she can get in contact with parents privately to give feedback about their child.
 
 On the other hand if the user log in as a **Parent** he/she can see pictures posted by the teacher, he/she has the ability to comment on those pictures, he can check the grade of his/her child, also they can get in contact with the teacher privately to ask him/her a specific question about their child.
