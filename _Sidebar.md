@@ -13,4 +13,4 @@
 
 * [Meeting 5](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-5)
 
-* [Done & To-Do list] (https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Done-%26-To-Do-list)
+* [Done & To-Do list](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Done-&-To-Do-list)
