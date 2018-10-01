@@ -8,7 +8,13 @@ Attendees: Nicholas, Makram, Emile, Khalid
 
 Get everyone to set up the SQL database on their computers, and interacting with Node. Get everyone to set up a server to interact with a web browser. Discuss potential database structures, and agree on future issues to work on.
 
-Done: Set up interactions between SQL, Node and Web
+Done: 
 
-To Do: Get form data to Node for Wednesday, fill in Khaled on group chat
+* Set up interactions between SQL, Node and Web
+
+To Do: 
+
+* Get form data to Node for Wednesday
+
+* Fill in Khaled on group chat
 
