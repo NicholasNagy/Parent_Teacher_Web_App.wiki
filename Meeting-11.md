@@ -4,7 +4,7 @@ Time: 11h30 a.m. - 8h30 p.m.
 
 Attendees: Nicholas, Emile, Khalid, and Khaled
 
-**Description: **
+**Description:**
 
 Discussed the design of the database, and went over what we should do during our meeting time. We discussed possible implementations, and decided to refactor the server we had set up using the express module to really clean up our code. We decided to then start working on the signup process, but ran into errors when the form was posting its information.
 
