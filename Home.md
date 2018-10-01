@@ -4,4 +4,4 @@ The project's goal is to create a parent-teacher web app which enables teachers 
 
 We will be using HTML, CSS for front end, NodeJs for backend, MySql for Database. 
 
-![](https://drive.google.com/file/d/1-rF0_AqviSvWLgOaPCgD5zTFORcrcP95/view?usp=sharing)
+![Parent Teacher Web App Database Design](https://github.com/NicholasNagy/Parent_Teacher_Web_App/blob/master/database.jpg)
