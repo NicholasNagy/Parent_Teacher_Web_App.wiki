@@ -8,6 +8,14 @@ Attendees: Khaled, Nicholas, Makram
 
 Discussed how to get the data from the form. Khaled showed us the code he used to get the data, and now we set up more requirements to make the sign up page more dynamic, and better improve our code for the signup page.
 
-Done: fix last meeting's issue and talk about additional requirements.
+Done: 
 
-To do: Refine requirements, fix up signup page
+* Fix last meeting's issue
+
+* Discuss additional requirements.
+
+To do: 
+
+* Refine requirements
+
+* Fix up signup page
