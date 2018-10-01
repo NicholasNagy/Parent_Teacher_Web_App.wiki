@@ -2,7 +2,7 @@ Date: September 24th, 2018
 
 Time: 5h30-9h
 
-Attendees: Nicholas, Makram, Emile, Khalid
+Attendees: Nicholas (Scrum Master), Makram, Emile, Khalid
 
 **Description:**
 
