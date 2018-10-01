@@ -2,7 +2,7 @@ Date: September 26th, 2018
 
 Time: 11h30-1h15
 
-Attendees: Khaled, Nicholas, Makram
+Attendees: Khaled, Nicholas (Scrum Master), Makram
 
 **Description:**
 
