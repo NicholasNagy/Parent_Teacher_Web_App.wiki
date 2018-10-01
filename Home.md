@@ -2,7 +2,7 @@ Welcome to the Parent Teacher Web App Wiki!
 
 The project's goal is to create a parent-teacher web app which enables teachers to distribute the grades of students, communicate with the parents, and post updates and images. On the other hand, parents can view their children's grades, communicate with the teachers, and comment on posts. 
 
-We will be using HTML, CSS and JavaScript for front end, NodeJs for backend, MySql for Database. 
+We will be using HTML, CSS and JavaScript for front end, NodeJs for backend, MySql for Database. Let it be noted that priorities are set using tags, but also the order of their priorities is set in the projects tab, so issues at the top of the list are to be done first. 
 
 ***
 
