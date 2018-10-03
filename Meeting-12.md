@@ -11,11 +11,13 @@ We tested the Signup/Sign in page with multiple entries, we tested the response 
 Pair Programming: Emile & Nicholas (Comment Mechanism) / Makram & Khaled (Front-End) 
 
 Done:
+
 * Signup/Sign in as teacher/parent 
 * Posting a public post
 * Fetching previous posts
 
 To Do:
+
 * Fix minor bugs.
 * Comment mechanism need to be implemented.
 * Show the user name of the person who posted.
