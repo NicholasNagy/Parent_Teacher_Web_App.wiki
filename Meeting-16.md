@@ -4,11 +4,11 @@ Time: 4:30h-5h p.m.
 
 Attendees: Nicholas (Scrum Master), Khaled, Khalid, and Emile
 
-Description:
+**Description**:
 
 Discussed work distribution and assigned issues for everyone to work on. Discussed the specifics of several issues. Discussed the implementation of private messaging both on front and back end. Discussed the use of scripting languages within the project and the newly added files and folders for the testing process. Discussed the upcoming project presentation. 
 
-Done:
+**Done:**
 
 Assigned issues to all members 
 
@@ -18,7 +18,7 @@ Discussed the implementation of private messaging
 
 Discussed project presentation.
 
-To Do:
+**To Do:**
 
 Improve the current tests
 
