@@ -4,7 +4,7 @@ Time: 6h p.m. - 10 p.m.
 
 Attendees: Nicholas (Scrum Master), Makram, Emile
 
-**Description: **
+**Description:**
 
 * Discussed the design of the UI for private messaging. We drew some templates and chose which one would be the best to implement. 
 * Discussed how the private conversations will be stored on the database. 
