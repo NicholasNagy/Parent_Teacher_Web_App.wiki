@@ -4,7 +4,7 @@ Time: 5h p.m. - 9h p.m.
 
 Attendees: Nicholas (Scrum Master), Makram, Khaled
 
-**Description: **
+**Description:**
 
 Worked on implementing the feature where users can view their user information. Worked on implementing testing case 1. Created designs for modifying user data to be implemented.
 
