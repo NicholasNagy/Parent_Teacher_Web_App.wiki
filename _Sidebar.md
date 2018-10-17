@@ -49,3 +49,5 @@
 * [Meeting 7](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-19)
 
 * [Meeting 8]()
+
+* [Planning for the Next Spring](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Planning-for-Next-Sprint)
