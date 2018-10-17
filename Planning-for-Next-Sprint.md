@@ -4,7 +4,7 @@ We have narrowed down a list of main tasks we wish to work on for the next sprin
 
 ### First Week of Sprint 4 (to be done first): 
 
-*  Implement cookies to hold and pass data between pages. Our current approach is not ideal as it requires forms to be submitted every time we wish to pass data (_Assigned to:_ Everyone). 
+*  Implement cookies to hold and pass data between pages. Our current approach is not ideal as it requires forms to be submitted each time we wish to pass data (_Assigned to:_ Everyone). 
 
 * Refactor our router code to simplify cookie implementation. (_Assigned to: Everyone_)  
 
