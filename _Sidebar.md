@@ -50,4 +50,4 @@
 
 * [Meeting 8]()
 
-* [Planning for the Next Spring](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Planning-for-Next-Sprint)
+* [Sprint 4 Planning](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Planning-for-Next-Sprint)
