@@ -33,6 +33,7 @@
 * [Meeting 7](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-12)
 
 ### Sprint 3
+---
 
 * [Meeting 1](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-13)
 
@@ -53,6 +54,9 @@
 * [Sprint 4 Planning](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Planning-for-Next-Sprint)
 
 ### Sprint 4
+---
 
 * [Meeting 1](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-21)
+
+* [Meeting 2]()
 
