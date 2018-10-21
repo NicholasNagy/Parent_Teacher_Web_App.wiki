@@ -2,7 +2,7 @@ Date: Saturday, 20th October
 
 Time: 12h45 p.m. - 1h15 p.m.
 
-Attendees: Nicholas (Scrum Master), Emile, Khaled, khalid
+Attendees: Nicholas (Scrum Master), Emile, Khaled, Khalid, Makram
 
 **Description:**
 
