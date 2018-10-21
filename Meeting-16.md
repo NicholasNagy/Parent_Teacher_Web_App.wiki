@@ -10,18 +10,18 @@ Discussed work distribution and assigned issues for everyone to work on. Discuss
 
 **Done:**
 
-Assigned issues to all members 
+* Assigned issues to all members 
 
-Discussed newly added testing files
+* Discussed newly added testing files
 
-Discussed the implementation of private messaging 
+* Discussed the implementation of private messaging 
 
-Discussed project presentation.
+* Discussed project presentation.
 
 **To Do:**
 
-Improve the current tests
+* Improve the current tests
 
-Work on high priority issues
+* Work on high priority issues
 
-Discuss the presentation more in detail. 
+* Discuss the presentation more in detail. 
