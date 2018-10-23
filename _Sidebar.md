@@ -58,5 +58,7 @@
 
 * [Meeting 1](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-21)
 
-* [Meeting 2]()
+* [Meeting 2](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-22)
+
+* [Meeting 3]()
 
