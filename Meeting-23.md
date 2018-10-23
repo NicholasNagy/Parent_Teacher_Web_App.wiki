@@ -8,11 +8,11 @@ Attendees: Nicholas (Scrum Master), Makram, Emile, Khaled, Khalid
 
 Discussed basic plans for the implementations of our features. More in-depth planning is needed to understand the scope what needs to be done in order to come and integrate everything together. 
 
-Done:
+**Done:**
 
 * Outline base implementations of our features
 
-To Do:
+**To Do:**
 
 * Continue planning/designing methods of implementation for our features
 
