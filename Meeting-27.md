@@ -10,8 +10,12 @@ We discussed the implementation, and finalized the design of each feature. All t
 
 Done:
 
-* Finalized design
+* Finalized feature design
+
+* Finalized testing design
 
 To do:
 
 * Implement the features
+
+* Implement the test cases
