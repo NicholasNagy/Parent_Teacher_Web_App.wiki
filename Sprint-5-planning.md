@@ -5,6 +5,8 @@ These are a list of small non-crucial issues that need to be fixed:
 * Horizontal scrolling in homepage hides posts behind side bar on the homepage
 * Route all the side bar and nav bar buttons on ALL pages
 * Show logged in user name in the nav-bar on all pages.
+* Ignore case search
+* No duplicate friends
 
 ### Incomplete tasks from sprint 4.
 
