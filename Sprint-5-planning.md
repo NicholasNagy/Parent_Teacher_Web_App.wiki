@@ -6,7 +6,8 @@ These are a list of small non-crucial issues that need to be fixed:
 * Route all the side bar and nav bar buttons on ALL pages
 * Show logged in user name in the nav-bar on all pages.
 * Ignore case search
-* No duplicate friends
+* No duplicate friends/groups
+* Redirect parents to teacher homepage
 
 ### Incomplete tasks from sprint 4.
 
