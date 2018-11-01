@@ -13,5 +13,5 @@ Below, you can find the tables that we are using for our database. Let it be not
 ![Parent Teacher Web App Database Design](https://github.com/NicholasNagy/Parent_Teacher_Web_App/blob/master/Software_Design.png)
 
 
-# Database
+# Sprint 4 Burn Down Chart
 ![Sprint 4 Burn down chart]
