@@ -14,4 +14,4 @@ Below, you can find the tables that we are using for our database. Let it be not
 
 
 # Sprint 4 Burn Down Chart
-![Sprint 4 Burn down chart]
+![Sprint 4 Burn down chart](https://raw.githubusercontent.com/NicholasNagy/Parent_Teacher_Web_App/master/sprint4BurndownChart.png)
