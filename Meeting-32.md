@@ -1,4 +1,4 @@
-**Date:** October 6th, 2018
+**Date:** November 6th, 2018
 
 **Time:** 5h30 p.m. to 7h00 p.m.
 
