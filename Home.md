@@ -15,6 +15,8 @@ Below you will find the ER diagram for our database.
 
 # Software Architecture
 
+Below you will find a diagram representing the architecture of our software system.
+
 ![Software Architecture](https://github.com/NicholasNagy/Parent_Teacher_Web_App/blob/master/architecture.jpg)
 
 ---
