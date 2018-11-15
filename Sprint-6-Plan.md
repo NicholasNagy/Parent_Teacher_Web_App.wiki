@@ -10,9 +10,18 @@ Below, you will find a list of features/issues that we plan to fix for the upcom
 
 * fix apostrophe issue when users use them for queries
 
+* Get rid of useless and redundant database queries. (use promise functions whenever possible). 
+
 * Improve search function
 
-* Fix some styling issues
+* Try to set up the website online with a heroku domain
+
+**Improve styling and fix scaling issues**
+* Scaling on the group page and wall pages need to be fixed as they are being cut off horizontally. 
+* Improve the styling for the groups page
+* Improve the general styling across pages to be more consistent with the website them. 
+
+
 
 ### Large tasks
 
