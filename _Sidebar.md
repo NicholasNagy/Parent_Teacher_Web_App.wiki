@@ -97,5 +97,7 @@
 
 * [Meeting 8](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-38)
 
+* [Meeting 9](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-39)
+
 * [Sprint 6 Planning](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Sprint-6-Plan)
 
