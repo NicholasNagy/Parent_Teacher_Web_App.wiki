@@ -13,5 +13,14 @@ Below you will find the ER diagram for our database.
 ![Parent Teacher Web App Database Design](https://github.com/NicholasNagy/Parent_Teacher_Web_App/blob/master/Software_Design.png)
 
 
+# Software Architecture
+
+![Software Architecture](https://github.com/NicholasNagy/Parent_Teacher_Web_App/blob/master/architecture.jpg)
+
+---
+
+
 # Sprint 4 Burn Down Chart
 ![Sprint 4 Burn down chart](https://raw.githubusercontent.com/NicholasNagy/Parent_Teacher_Web_App/master/sprint4BurndownChart.png)
+
+
