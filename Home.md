@@ -27,5 +27,5 @@ Below you will find a diagram representing the architecture of our software syst
 
 
 
-# Sprint 4 Burn Down Chart
-![Sprint 4 Burn down chart](https://github.com/NicholasNagy/Parent_Teacher_Web_App/blob/master/sprint5BurndownChart.png)
+# Sprint 5 Burn Down Chart
+![Sprint 5 Burn down chart](https://github.com/NicholasNagy/Parent_Teacher_Web_App/blob/master/sprint5BurndownChart.png)
