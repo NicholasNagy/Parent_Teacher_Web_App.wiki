@@ -101,3 +101,8 @@
 
 * [Sprint 6 Planning](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Sprint-6-Plan)
 
+### Sprint 6
+---
+
+* [Meeting 1]()
+
