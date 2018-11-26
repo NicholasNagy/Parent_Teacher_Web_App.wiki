@@ -12,11 +12,11 @@ Pertaining to the code and feature implementation, we reviewed and set prioritie
 
 **Done:**
 
-Planning for the coming week (issue prioritization/project presentation)
+* Planning for the coming week (issue prioritization/project presentation)
 
 **To Do:**
 
-  Continue implementation
-  Continue preparing for the project demo
+* Continue implementation
+* Continue preparing for the project demo
 
 
