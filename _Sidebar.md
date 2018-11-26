@@ -108,3 +108,5 @@
 
 * [Meeting 2](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-41)
 
+* [Meeting 3](https://github.com/NicholasNagy/Parent_Teacher_Web_App/wiki/Meeting-42)
+
