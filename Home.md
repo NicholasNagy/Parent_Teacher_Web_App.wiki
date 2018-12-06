@@ -10,7 +10,7 @@ We will be using HTML, CSS and JavaScript for front end, NodeJs for backend, MyS
 
 Below you will find the ER diagram for our database.
 
-![Parent Teacher Web App Database Design](https://github.com/NicholasNagy/Parent_Teacher_Web_App/blob/master/Software_Design.png)
+![Parent Teacher Web App Database Design](https://github.com/NicholasNagy/Parent_Teacher_Web_App/blob/master/ERDiagram.jpg)
 
 
 # Software Architecture
